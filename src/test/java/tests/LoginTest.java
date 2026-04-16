@@ -1,5 +1,7 @@
 package tests;
 
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
@@ -21,6 +23,10 @@ public class LoginTest {
 
         driver.get("https://www.google.com");
         //csok
+        // 🔍 Find search box and type
+        driver.findElement(By.xpath("//textarea[@name='q']"))
+              .sendKeys("Selenium WebDriver" + Keys.ENTER);
+
 
         System.out.println("Title: " + driver.getTitle());
 
